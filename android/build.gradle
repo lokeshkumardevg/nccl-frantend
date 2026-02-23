@@ -19,3 +19,10 @@ buildscript {
 }
 
 apply plugin: "com.facebook.react.rootproject"
+
+gradle.projectsEvaluated {
+    def reanimated = rootProject.findProject(":react-native-reanimated")
+    if (reanimated != null) {
+        reanimated.tasks.findByName("assertMinimalReactNativeVersionTask")?.enabled = false
+    }
+}

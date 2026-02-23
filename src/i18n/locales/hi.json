@@ -1,0 +1,46 @@
+{
+    "common": {
+        "welcome": "स्वागत है",
+        "login": "लॉगिन",
+        "register": "रजिस्टर",
+        "logout": "लॉग आउट",
+        "profile": "प्रोफ़ाइल",
+        "save": "सहेजें",
+        "edit": "संपादन",
+        "cancel": "रद्द करें",
+        "change_language": "भाषा बदलें"
+    },
+    "tabs": {
+        "home": "होम",
+        "looking": "खोजें",
+        "my_cricket": "मेरा क्रिकेट",
+        "community": "कम्युनिटी",
+        "store": "स्टोर"
+    },
+    "drawer": {
+        "pro": "PRO मात्र ₹199 में",
+        "my_cricket": "मेरा क्रिकेट",
+        "store": "क्रिकहीरोज स्टोर",
+        "leaderboard": "लीडरबोर्ड",
+        "awards": "पुरस्कार",
+        "more": "अधिक"
+    },
+    "profile": {
+        "name": "पूरा नाम",
+        "phone": "मोबाइल नंबर",
+        "location": "स्थान",
+        "gender": "लिंग",
+        "role": "खेलने की भूमिका",
+        "batting": "बैटिंग शैली",
+        "bowling": "बॉलिंग शैली",
+        "dob": "जन्म तिथि",
+        "email": "ईमेल",
+        "complete_profile": "प्रोफ़ाइल पूरी करें",
+        "edit_profile": "प्रोफ़ाइल संपादित करें",
+        "stats": "आंकड़े",
+        "connections": "कनेक्शन",
+        "settings": "सेटिंग्स",
+        "purchase_history": "खरीद इतिहास",
+        "notification_prefs": "सूचना प्राथमिकताएं"
+    }
+}

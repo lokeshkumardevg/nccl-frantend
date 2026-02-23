@@ -1,0 +1,46 @@
+{
+    "common": {
+        "welcome": "Welcome",
+        "login": "Login",
+        "register": "Register",
+        "logout": "Logout",
+        "profile": "Profile",
+        "save": "Save",
+        "edit": "Edit",
+        "cancel": "Cancel",
+        "change_language": "Change Language"
+    },
+    "tabs": {
+        "home": "Home",
+        "looking": "Looking",
+        "my_cricket": "My Cricket",
+        "community": "Community",
+        "store": "Store"
+    },
+    "drawer": {
+        "pro": "PRO at ₹199",
+        "my_cricket": "My Cricket",
+        "store": "CricHeroes Store",
+        "leaderboard": "Leaderboard",
+        "awards": "Awards",
+        "more": "More"
+    },
+    "profile": {
+        "name": "Full Name",
+        "phone": "Mobile Number",
+        "location": "Location",
+        "gender": "Gender",
+        "role": "Playing Role",
+        "batting": "Batting Style",
+        "bowling": "Bowling Style",
+        "dob": "Date of Birth",
+        "email": "Email",
+        "complete_profile": "Complete Profile",
+        "edit_profile": "Edit Profile",
+        "stats": "Stats",
+        "connections": "Connections",
+        "settings": "Settings",
+        "purchase_history": "Purchase History",
+        "notification_prefs": "Notification Preferences"
+    }
+}
